@@ -38,7 +38,7 @@
  - SWD Reset sequence (50xHIGH + 16xLOW)
  - SWD Read & Write transactions
  - Optional data phase after WAIT/FAULT on read or write request (sticky overrun)
- - Configurable turnaround duration (1-8 cycles; Default: 1)
+ - Configurable turnaround duration (1-4 cycles; Default: 1)
  - Optional trailing dummy cycles after transaction (1-8 cycles; Default: OFF)
  - Detection of bad/missing ACK from target
  - Detection of read data parity error
